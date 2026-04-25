@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UK Weather App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <div class="weather-card">
+      <h1>UK Weather App</h1>
+      <p>Enter a UK city name to see the current weather.</p>
+      <div class="input-group">
+        <label for="city-input">City</label>
+        <input id="city-input" type="text" placeholder="e.g. London" autocomplete="off" />
+        <button id="search-btn">Get Weather</button>
+      </div>
+      <div id="status" class="status"></div>
+      <section id="weather-result" class="weather-result hidden">
+        <div class="location-row">
+          <span class="label">Location:</span>
+          <span id="location-name"></span>
+        </div>
+        <div class="weather-row">
+          <span class="label">Temperature:</span>
+          <span id="temperature"></span>
+        </div>
+        <div class="weather-row">
+          <span class="label">Condition:</span>
+          <span id="condition"></span>
+        </div>
+        <div class="weather-row">
+          <span class="label">Wind Speed:</span>
+          <span id="wind-speed"></span>
+        </div>
+        <div class="weather-row">
+          <span class="label">Time:</span>
+          <span id="observation-time"></span>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
